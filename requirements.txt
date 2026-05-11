@@ -1,0 +1,21 @@
+# Dependências do minispark — Python 3.10+ é necessário.
+# Usa-se >= em vez de == para que `pip install -r requirements.txt` funcione
+# tanto em Python 3.10–3.13 (rodando versões mais antigas das libs) quanto em
+# Python 3.14+ (rodando as versões mais novas com wheel disponível).
+
+# Logs coloridos para a demonstração ao vivo
+rich>=13.7
+
+# Serialização de funções (lambdas) entre processos — essencial no Windows
+# (multiprocessing usa spawn, e o pickle padrão não suporta lambdas).
+cloudpickle>=3.0
+
+# Visualização final de resultados agregados (exemplos do ENEM)
+pandas>=2.2
+matplotlib>=3.8
+
+# Download dos Microdados do ENEM
+requests>=2.32
+
+# Testes unitários da engine
+pytest>=8.0
